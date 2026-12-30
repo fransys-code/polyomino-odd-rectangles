@@ -1,5 +1,9 @@
 # No polyomino with at most 24 cells tiles a rectangle with exactly 5, 7 or 9 copies
 
+> **Maintained copy:** this project now lives in [fransys-code/math-computations](https://github.com/fransys-code/math-computations/tree/main/polyomino-odd-rectangles), which also cites later and additional work: T. B. Hughes's proof, announced in November 2026 and [formalized in Lean](https://palomar-registry.org/entry?id=PALOMAR-2026-11-26-000037&version=1), that 5 copies are impossible for every non-rectangular polyomino, and A. Talon's thesis ([arXiv:2002.11615](https://arxiv.org/abs/2002.11615)). This repository restores the original history and is kept for reference; the text below is the original one.
+>
+> **About the dates:** this repository was public from November 2026, was deleted when our projects were grouped in December 2026, and was put back online on 30 December 2026. The two commits of 22 November 2026 have their original content and dates; only the author identity was normalised, which changed their hashes (originally `b45eb02` and `59d5dee`). Git dates are declarative and are not independent proof.
+
 A polyomino *tiles a rectangle with k copies* when k congruent copies of it (rotations and
 reflections allowed) fill a rectangle exactly. The smallest such k is the *order* of the polyomino,
 the smallest odd one its *odd-order*. Rectangles have order 1. For non-rectangular polyominoes, 3
